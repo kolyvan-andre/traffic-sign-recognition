@@ -32,3 +32,12 @@
 - Никакой логики, специфичной для одной архитектуры, внутри `train.py`.
 - `experiments/*.json` — **единственный источник правды** о результатах. Не хардкодить метрики.
 - Gradio-демо загружает модель **один раз при старте**, не при каждом запросе.
+
+## Запуск скриптов
+Все скрипты запускать из корня проекта через `-m`:
+- `python -m src.train --model resnet50 --epochs 20`
+- `python -m src.evaluate --model-path models/resnet50_....pth`
+- `python -m app.demo --model-path models/resnet50_....pth`
+- `python -m reports.generate_report`
+
+Никогда не запускать как `python src/train.py` — сломается импорт.
