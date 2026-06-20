@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Веса моделей (синхронизация через Google Drive)
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Датасет (скачивается отдельно)
+data/
+
+# Артефакты экспериментов и отчётов
+experiments/*.json
+reports/*.xlsx
+reports/*.pdf
+*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# ОС
+.DS_Store
+Thumbs.db
